@@ -12,7 +12,7 @@ Version Alpha 1.01 is the initial version of DCGT.
 ## Alpha 1.02
 
 ###Version Description
-A 1.02 will add minor update to allow anyone to run the program
+Alpha 1.02 will add minor update to allow anyone to run the program
 
 ###Updates
 
